@@ -1,6 +1,6 @@
 # Traitors Project
 
-Game-theory, psychology, and Monte Carlo analysis of *The Traitors* (UK format), built around comparing independent reasoning from multiple AI systems (Claude, Copilot, Hermes) against an actual runnable simulation.
+Game-theory, psychology, and Monte Carlo analysis of *The Traitors* (UK format) see on wiki https://en.wikipedia.org/wiki/The_Traitors_(British_TV_series), built around comparing independent reasoning from multiple AI systems (Claude, Copilot, Hermes) against an actual runnable simulation.
 
 ## Structure
 
